@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanta — Good Food, Good Days</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <nav id="navbar">
+        <a href="#" class="nav-logo"><span class="nav-logo-dot"></span>Kanta</a>
+        <ul class="nav-links">
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reservation">Reservasi</a></li>
+            <li><a href="#specials">Special</a></li>
+            <li><a href="#reviews">Ulasan</a></li>
+        </ul>
+        <a href="#reservation" class="nav-cta">Pesan Meja</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════════════ -->
+    <section id="hero">
+        <div class="hero-left">
+            <div class="hero-tag">
+                <div class="hero-tag-line"></div>
+                <span>Kemang, Jakarta Selatan · Buka 10–22</span>
+            </div>
+            <h1 class="hero-title">Makan enak,<br>momen yang<br><em>tak terlupakan.</em></h1>
+            <p class="hero-desc">Kanta adalah tempat di mana bahan lokal segar bertemu dengan suasana hangat. Setiap
+                hidangan dibuat dengan rasa, bukan sekadar resep.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn-primary">Lihat Menu</a>
+                <a href="#reservation" class="btn-ghost">
+                    <div class="btn-ghost-icon">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5">
+                            <path
+                                d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    Pilih Meja
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div>
+                    <div class="hero-stat-num">4.9</div>
+                    <div class="hero-stat-label">Google Rating</div>
+                </div>
+                <div>
+                    <div class="hero-stat-num">2k+</div>
+                    <div class="hero-stat-label">Ulasan Positif</div>
+                </div>
+                <div>
+                    <div class="hero-stat-num">6th</div>
+                    <div class="hero-stat-label">Tahun Berjalan</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+
+            <!-- FOTO UTAMA HERO (kotak besar atas) -->
+            <!-- Ganti src dengan foto makanan / suasana restoran -->
+            <div class="hero-img-main">
+                <img src="assets/resto 1.webp" alt="Suasana Kanta Restaurant" class="img-cover">
+                <div class="hero-badge">
+                    <div class="hb-dot"></div>
+                    <div>
+                        <div class="hb-text">Menu tersedia sekarang</div>
+                        <div class="hb-sub">Spesial weekend · Terbatas</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-img-row">
+
+                <!-- FOTO HERO KIRI BAWAH (panel terra/merah) -->
+                <!-- Ganti src dengan foto chef / dapur / menu spesial -->
+                <div class="hero-b1">
+                    <div class="hero-b1-img">
+                        <img src="assets/chef 1.webp" alt="Chef's Pick" class="img-cover">
+                    </div>
+                    <div class="hero-b1-content">
+                        <div class="hero-b1-tag">Chef's pick</div>
+                        <div class="hero-b1-name">Seasonal<br><em>Local Menu</em></div>
+                    </div>
+                </div>
+
+                <!-- FOTO HERO KANAN BAWAH (panel gelap) -->
+                <!-- Ganti src dengan foto minuman / dessert / close-up -->
+                <div class="hero-b2">
+                    <img src="assets/drink 1.webp" alt="Signature Drink" class="img-cover">
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-line"></div><span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap">
+        <div class="marquee-track">
+            <span class="marquee-item">Bahan Lokal Segar <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">No MSG <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Open Kitchen <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Pet Friendly <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Live Music Jumat <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Farm to Table <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Bahan Lokal Segar <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">No MSG <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Open Kitchen <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Pet Friendly <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Live Music Saturday <span class="marquee-sep">◆</span></span>
+            <span class="marquee-item">Farm to Table <span class="marquee-sep">◆</span></span>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════
+       ABOUT
+       ═══════════════════════════════════════════════ -->
+    <section id="about">
+        <div class="about-visual reveal">
+
+            <!-- FOTO ABOUT UTAMA (portrait 4:5) -->
+            <!-- Ganti src dengan foto interior / suasana kafe -->
+            <div class="about-img-main">
+                <img src="assets/resto 3.webp" alt="Suasana dalam Kanta" class="img-cover">
+                <div class="about-badge">
+                    <div class="ab-year">2019</div>
+                    <div class="ab-lbl">Berdiri sejak</div>
+                </div>
+            </div>
+
+            <!-- POLAROID FLOAT: foto atas + strip caption bawah -->
+            <div class="about-float">
+                <!-- Foto bagian atas — ganti src dengan foto suasana / makanan close-up -->
+                <div class="about-float-photo">
+                    <img src="assets/tamu.jpg" alt="Kepuasan tamu Kanta" class="img-cover">
+                </div>
+                <!-- Strip putih bawah (gaya polaroid) -->
+                <div class="about-float-caption">
+                    <div class="afc-stars">★★★★★</div>
+                    <div class="afc-num">98<span>%</span></div>
+                    <div class="afc-label">kepuasan tamu</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="about-content">
+            <div class="section-tag reveal">
+                <div class="section-tag-line"></div><span>Kisah Kami</span>
+            </div>
+            <h2 class="about-title reveal rd1">Dapur terbuka,<br>hati yang hangat.</h2>
+            <p class="about-body reveal rd2">Kanta lahir dari keyakinan sederhana — makanan terbaik datang dari bahan
+                yang jujur dan tangan yang peduli. Kami bermitra langsung dengan petani lokal Jawa Barat untuk
+                memastikan setiap bahan yang masuk ke dapur kami adalah yang paling segar.</p>
+            <div class="about-tags reveal rd2">
+                <span class="about-tag">🌱 Farm-to-table</span>
+                <span class="about-tag">🤝 Petani Lokal</span>
+                <span class="about-tag">♻️ Zero Waste</span>
+                <span class="about-tag">🐾 Pet Friendly</span>
+            </div>
+            <div class="about-quote reveal rd3">
+                <p>"Kami tidak ingin jadi restoran yang paling mewah. Kami ingin jadi tempat di mana kamu selalu ingin
+                    kembali."</p>
+                <cite>— Rian Kusuma, Pendiri Kanta</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+       MENU
+       ═══════════════════════════════════════════════ -->
+    <section id="menu">
+        <div class="menu-header reveal">
+            <div>
+                <div class="section-tag">
+                    <div class="section-tag-line"></div><span>Menu Kami</span>
+                </div>
+                <h2 class="section-title">Pilihan untuk<br><em>setiap selera</em></h2>
+            </div>
+            <div class="menu-tabs">
+                <button class="menu-tab active" onclick="switchTab(this)">Makanan</button>
+                <button class="menu-tab" onclick="switchTab(this)">Minuman</button>
+                <button class="menu-tab" onclick="switchTab(this)">Dessert</button>
+            </div>
+        </div>
+
+        <div class="menu-grid">
+
+            <!-- CARD FEATURED (kolom 2) -->
+            <div class="menu-card featured reveal rd1">
+                <div class="menu-card-img c1">
+                    <div class="menu-badge badge-chef">Chef's Rec</div>
+                    <!-- Ganti src dengan foto Nasi Goreng Kampung -->
+                    <img src="assets/nasgor.webp" alt="Nasi Goreng Kampung" class="img-cover">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <div class="menu-card-name">Nasi Goreng Kampung</div>
+                        <div class="menu-card-price">Rp 38.000</div>
+                    </div>
+                    <p class="menu-card-desc">Nasi goreng khas kami dengan telur mata sapi, ayam suwir, sayuran segar
+                        pilihan, dan sambal terasi buatan sendiri. Disajikan dengan kerupuk udang dan acar.</p>
+                    <div class="menu-card-meta">
+                        <span class="menu-meta-tag">🌶 Medium</span>
+                        <span class="menu-meta-tag">⏱ 12 mnt</span>
+                        <span class="menu-meta-tag">👤 1 porsi</span>
+                        <button class="menu-add">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="menu-card reveal rd2">
+                <div class="menu-card-img c2">
+                    <div class="menu-badge badge-fav">Favorit</div>
+                    <!-- Ganti src dengan foto Soto Ayam -->
+                    <img src="assets/soto.webp" alt="Soto Ayam Kanta" class="img-cover">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <div class="menu-card-name">Soto Ayam Kanta</div>
+                        <div class="menu-card-price">Rp 32.000</div>
+                    </div>
+                    <p class="menu-card-desc">Kuah bening rempah khas dengan ayam kampung, bihun, dan telur rebus.
+                        Disajikan hangat.</p>
+                    <div class="menu-card-meta">
+                        <span class="menu-meta-tag">🌿 Mild</span>
+                        <span class="menu-meta-tag">⏱ 10 mnt</span>
+                        <button class="menu-add">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="menu-card reveal rd3">
+                <div class="menu-card-img c3">
+                    <div class="menu-badge badge-new">Baru</div>
+                    <!-- Ganti src dengan foto Pasta Balado -->
+                    <img src="assets/pasta.webp" alt="Pasta Balado" class="img-cover">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <div class="menu-card-name">Pasta Balado</div>
+                        <div class="menu-card-price">Rp 42.000</div>
+                    </div>
+                    <p class="menu-card-desc">Perpaduan pasta al dente dengan saus balado pedas manis ala Minang. Fusion
+                        yang unexpected.</p>
+                    <div class="menu-card-meta">
+                        <span class="menu-meta-tag">🌶 Spicy</span>
+                        <span class="menu-meta-tag">⏱ 15 mnt</span>
+                        <button class="menu-add">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="menu-card reveal rd1">
+                <div class="menu-card-img c4">
+                    <!-- Ganti src dengan foto Kanta Burger -->
+                    <img src="assets/burger.webp" alt="Kanta Burger" class="img-cover">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <div class="menu-card-name">Kanta Burger</div>
+                        <div class="menu-card-price">Rp 55.000</div>
+                    </div>
+                    <p class="menu-card-desc">Beef patty 150gr, keju cheddar leleh, selada segar, tomat lokal, dan saus
+                        khas Kanta.</p>
+                    <div class="menu-card-meta">
+                        <span class="menu-meta-tag">🥩 Beef</span>
+                        <span class="menu-meta-tag">⏱ 18 mnt</span>
+                        <button class="menu-add">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="menu-card reveal rd2">
+                <div class="menu-card-img c5">
+                    <!-- Ganti src dengan foto Garden Bowl -->
+                    <img src="assets/salad.webp" alt="Garden Bowl" class="img-cover">
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <div class="menu-card-name">Garden Bowl</div>
+                        <div class="menu-card-price">Rp 45.000</div>
+                    </div>
+                    <p class="menu-card-desc">Sayuran segar musiman, quinoa, cherry tomato, dan dressing lemon-madu yang
+                        segar.</p>
+                    <div class="menu-card-meta">
+                        <span class="menu-meta-tag">🌿 Vegan</span>
+                        <span class="menu-meta-tag">⏱ 8 mnt</span>
+                        <button class="menu-add">+</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════
+       RESERVATION
+       ═══════════════════════════════════════════════ -->
+    <section id="reservation">
+        <div class="res-header reveal">
+            <div class="section-tag">
+                <div class="section-tag-line"></div><span>Pilih Mejamu</span>
+            </div>
+            <h2 class="section-title">Reservasi <em>interaktif</em></h2>
+            <p class="res-desc">Pilih meja langsung dari denah kafe kami, tentukan waktu, dan kami konfirmasi dalam 30
+                menit. Tidak perlu telepon, tidak perlu menunggu.</p>
+        </div>
+        <div class="res-grid">
+            <div class="reveal rd1">
+                <span class="res-plan-label">Denah Kanta — pilih meja yang kamu inginkan</span>
+                <div class="res-floor-tabs">
+                    <button class="res-floor-tab active" onclick="switchFloor(this,'indoor')">Indoor</button>
+                    <button class="res-floor-tab" onclick="switchFloor(this,'outdoor')">Garden</button>
+                    <button class="res-floor-tab" onclick="switchFloor(this,'private')">Private</button>
+                </div>
+                <div class="floor-plan">
+                    <div id="floor-indoor">
+                        <div class="floor-section">
+                            <div class="floor-section-name">Dekat Jendela</div>
+                            <div class="table-row">
+                                <div class="table-unit window available"
+                                    onclick="selectTable(this,'A1','Jendela A1','2–3 orang')">
+                                    <div class="table-shape round">A1</div>
+                                    <div class="table-lbl">2–3 org</div>
+                                </div>
+                                <div class="table-unit window available"
+                                    onclick="selectTable(this,'A2','Jendela A2','2–3 orang')">
+                                    <div class="table-shape round">A2</div>
+                                    <div class="table-lbl">2–3 org</div>
+                                </div>
+                                <div class="table-unit window booked">
+                                    <div class="table-shape round">A3</div>
+                                    <div class="table-lbl">Penuh</div>
+                                </div>
+                                <div class="table-unit window available"
+                                    onclick="selectTable(this,'A4','Jendela A4','2–3 orang')">
+                                    <div class="table-shape round">A4</div>
+                                    <div class="table-lbl">2–3 org</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floor-section">
+                            <div class="floor-section-name">Area Tengah</div>
+                            <div class="table-row">
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'B1','Tengah B1','4 orang')">
+                                    <div class="table-shape rect">B1</div>
+                                    <div class="table-lbl">4 org</div>
+                                </div>
+                                <div class="table-unit booked">
+                                    <div class="table-shape rect">B2</div>
+                                    <div class="table-lbl">Penuh</div>
+                                </div>
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'B3','Tengah B3','4 orang')">
+                                    <div class="table-shape rect">B3</div>
+                                    <div class="table-lbl">4 org</div>
+                                </div>
+                            </div>
+                            <div class="table-row" style="margin-top:8px">
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'B4','Tengah B4','4–6 orang')">
+                                    <div class="table-shape rect" style="width:76px">B4</div>
+                                    <div class="table-lbl">4–6 org</div>
+                                </div>
+                                <div class="table-unit booked">
+                                    <div class="table-shape rect" style="width:76px">B5</div>
+                                    <div class="table-lbl">Penuh</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floor-section">
+                            <div class="floor-section-name">Pojok Bar</div>
+                            <div class="table-row">
+                                <div class="table-unit available" onclick="selectTable(this,'C1','Bar C1','1–2 orang')">
+                                    <div class="table-shape round" style="width:38px;height:38px">C1</div>
+                                    <div class="table-lbl">1–2 org</div>
+                                </div>
+                                <div class="table-unit available" onclick="selectTable(this,'C2','Bar C2','1–2 orang')">
+                                    <div class="table-shape round" style="width:38px;height:38px">C2</div>
+                                    <div class="table-lbl">1–2 org</div>
+                                </div>
+                                <div class="table-unit available" onclick="selectTable(this,'C3','Bar C3','1–2 orang')">
+                                    <div class="table-shape round" style="width:38px;height:38px">C3</div>
+                                    <div class="table-lbl">1–2 org</div>
+                                </div>
+                                <div class="table-unit booked">
+                                    <div class="table-shape round" style="width:38px;height:38px">C4</div>
+                                    <div class="table-lbl">Penuh</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="floor-outdoor" style="display:none">
+                        <div class="floor-section">
+                            <div class="floor-section-name">Taman Depan</div>
+                            <div class="table-row">
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'G1','Garden G1','2–4 orang')">
+                                    <div class="table-shape rect">G1</div>
+                                    <div class="table-lbl">2–4 org</div>
+                                </div>
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'G2','Garden G2','2–4 orang')">
+                                    <div class="table-shape rect">G2</div>
+                                    <div class="table-lbl">2–4 org</div>
+                                </div>
+                                <div class="table-unit booked">
+                                    <div class="table-shape rect">G3</div>
+                                    <div class="table-lbl">Penuh</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floor-section">
+                            <div class="floor-section-name">Dekat Kolam</div>
+                            <div class="table-row">
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'G4','Kolam G4','4–6 orang')">
+                                    <div class="table-shape round" style="width:54px;height:54px">G4</div>
+                                    <div class="table-lbl">4–6 org</div>
+                                </div>
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'G5','Kolam G5','4–6 orang')">
+                                    <div class="table-shape round" style="width:54px;height:54px">G5</div>
+                                    <div class="table-lbl">4–6 org</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="floor-private" style="display:none">
+                        <div class="floor-section">
+                            <div class="floor-section-name">Ruang Private</div>
+                            <div class="table-row">
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'P1','Private Room 1','6–10 orang')">
+                                    <div class="table-shape rect" style="width:84px;height:52px">P1</div>
+                                    <div class="table-lbl">6–10 org</div>
+                                </div>
+                                <div class="table-unit booked">
+                                    <div class="table-shape rect" style="width:84px;height:52px">P2</div>
+                                    <div class="table-lbl">Penuh</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="floor-section">
+                            <div class="floor-section-name">Semi-Private</div>
+                            <div class="table-row">
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'SP1','Semi-Private SP1','4–6 orang')">
+                                    <div class="table-shape rect" style="width:72px">SP1</div>
+                                    <div class="table-lbl">4–6 org</div>
+                                </div>
+                                <div class="table-unit available"
+                                    onclick="selectTable(this,'SP2','Semi-Private SP2','4–6 orang')">
+                                    <div class="table-shape rect" style="width:72px">SP2</div>
+                                    <div class="table-lbl">4–6 org</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="res-legend">
+                    <div class="res-legend-item">
+                        <div class="res-legend-dot available"></div>Tersedia
+                    </div>
+                    <div class="res-legend-item">
+                        <div class="res-legend-dot booked"></div>Penuh
+                    </div>
+                    <div class="res-legend-item">
+                        <div class="res-legend-dot selected"></div>Dipilih
+                    </div>
+                </div>
+            </div>
+
+            <div class="res-form-panel reveal rd2">
+                <div class="res-form-title">Detail Reservasi</div>
+                <div class="res-form-sub">Isi data di bawah. Konfirmasi dikirim via WhatsApp dalam 30 menit.</div>
+                <div class="res-selected-info">
+                    <div class="res-selected-text" id="res-selected-text">Belum ada meja dipilih — klik meja di denah
+                    </div>
+                </div>
+                <div><label class="res-label">Nama Lengkap</label><input class="res-input" type="text"
+                        placeholder="Nama kamu"></div>
+                <div><label class="res-label">Nomor WhatsApp</label><input class="res-input" type="text"
+                        placeholder="+62 ..."></div>
+                <div class="res-row">
+                    <div><label class="res-label">Tanggal</label><input class="res-input" type="date" id="res-date">
+                    </div>
+                    <div>
+                        <label class="res-label">Jumlah Tamu</label>
+                        <select class="res-input" style="cursor:pointer;appearance:none;-webkit-appearance:none">
+                            <option>1–2 orang</option>
+                            <option>3–4 orang</option>
+                            <option>5–8 orang</option>
+                            <option>9+ orang</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="res-label">Pilih Waktu</label>
+                    <div class="res-time-slots">
+                        <div class="time-slot" onclick="selectTime(this)">10.00</div>
+                        <div class="time-slot" onclick="selectTime(this)">11.00</div>
+                        <div class="time-slot" onclick="selectTime(this)">12.00</div>
+                        <div class="time-slot full">13.00</div>
+                        <div class="time-slot" onclick="selectTime(this)">14.00</div>
+                        <div class="time-slot full">18.00</div>
+                        <div class="time-slot" onclick="selectTime(this)">19.00</div>
+                        <div class="time-slot" onclick="selectTime(this)">20.00</div>
+                        <div class="time-slot" onclick="selectTime(this)">21.00</div>
+                    </div>
+                </div>
+                <button class="res-submit" id="res-submit" onclick="submitReservation()">Konfirmasi Reservasi</button>
+                <p class="res-note">🔒 Data kamu aman · Tidak ada pembayaran di muka</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIALS -->
+    <section id="specials">
+        <div class="specials-header reveal">
+            <div class="section-tag">
+                <div class="section-tag-line"></div><span>Menu Spesial</span>
+            </div>
+            <h2 class="section-title">Hanya di hari<br><em>tertentu saja.</em></h2>
+            <p class="specials-desc">Menu rotasi mingguan dari bahan musiman terbaik. Datang sebelum habis.</p>
+        </div>
+        <div class="specials-row">
+            <div class="special-card reveal rd1">
+                <div class="sc-corner"></div>
+                <div class="sc-day">Senin & Rabu</div><span class="sc-emoji">🥣</span>
+                <div class="sc-name">Congee Premium</div>
+                <div class="sc-desc">Bubur ayam dengan kaldu 8 jam, jahe segar, dan topping pilihan.</div>
+                <div class="sc-price">Rp 28.000</div>
+            </div>
+            <div class="special-card reveal rd2">
+                <div class="sc-corner"></div>
+                <div class="sc-day">Selasa & Kamis</div><span class="sc-emoji">🍜</span>
+                <div class="sc-name">Mie Ayam Truffle</div>
+                <div class="sc-desc">Mie homemade, ayam suwir, dan minyak truffle lokal yang aromanya bikin lapar.</div>
+                <div class="sc-price">Rp 52.000</div>
+            </div>
+            <div class="special-card reveal rd3">
+                <div class="sc-corner"></div>
+                <div class="sc-day">Jumat & Sabtu</div><span class="sc-emoji">🥩</span>
+                <div class="sc-name">Steak Kambing Muda</div>
+                <div class="sc-desc">Kambing lokal marinating 24 jam, disajikan dengan sayuran panggang musiman.</div>
+                <div class="sc-price">Rp 98.000</div>
+            </div>
+            <div class="special-card reveal rd4">
+                <div class="sc-corner"></div>
+                <div class="sc-day">Setiap Hari</div><span class="sc-emoji">☕</span>
+                <div class="sc-name">Paket Ngopi Pagi</div>
+                <div class="sc-desc">Kopi single origin + roti bakar + telur — sarapan sempurna sebelum mulai hari.
+                </div>
+                <div class="sc-price">Rp 35.000</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews">
+        <div class="reviews-header reveal">
+            <div class="section-tag">
+                <div class="section-tag-line"></div><span>Kata Mereka</span>
+            </div>
+            <h2 class="section-title">Ulasan tamu<br><em>yang bicara.</em></h2>
+            <div class="reviews-rating">
+                <span class="rating-num">4.9</span>
+                <span class="rating-stars">★★★★★</span>
+                <span class="rating-count">dari 2.400+ ulasan</span>
+            </div>
+        </div>
+        <div class="testi-inner reveal rd1">
+            <div class="section-tag" style="justify-content:center">
+                <div class="section-tag-line"></div><span>Google Review</span>
+            </div>
+            <blockquote class="testi-quote" id="testi-quote">"Nasi gorengnya juara banget. Sudah coba banyak tempat,
+                tapi Kanta punya balance rasa yang susah dicari di tempat lain. Dan tempatnya nyaman sekali untuk kerja
+                atau santai."</blockquote>
+            <div class="testi-author" id="testi-author">— Anisa Rahma · Marketing Manager, Jakarta</div>
+            <div class="testi-nav">
+                <div class="testi-dot active" onclick="changeTesti(0)"></div>
+                <div class="testi-dot" onclick="changeTesti(1)"></div>
+                <div class="testi-dot" onclick="changeTesti(2)"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta-section">
+        <div class="cta-bg-text">Kanta</div>
+        <div class="cta-inner reveal">
+            <div class="section-tag" style="justify-content:center">
+                <div class="section-tag-line"></div><span>Mulai Hari Ini</span>
+            </div>
+            <h2 class="cta-title">Meja terbaikmu<br><em>menunggu di sini.</em></h2>
+            <p class="cta-desc">Dapatkan info promo dan menu spesial langsung ke WhatsApp kamu. Gratis ongkir untuk
+                pemesanan katering.</p>
+            <div class="cta-form">
+                <input type="text" placeholder="Nomor WhatsApp kamu">
+                <button>Dapatkan Info</button>
+            </div>
+            <p class="cta-note">🔒 Tidak ada spam · Hanya info promo terbaik</p>
+            <div class="cta-perks">
+                <div class="cta-perk">Gratis Ongkir Katering</div>
+                <div class="cta-perk">Garansi Kepuasan</div>
+                <div class="cta-perk">COD Tersedia</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand">Kanta</div>
+                <p class="footer-tagline">Good food, good days — di jantung Kemang, Jakarta Selatan.</p>
+                <div class="footer-socials">
+                    <a class="footer-social" href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-whatsapp" viewBox="0 0 16 16">
+                            <path
+                                d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+                        </svg>
+                    </a>
+                    <a class="footer-social" href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-instagram" viewBox="0 0 16 16">
+                            <path
+                                d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334" />
+                        </svg>
+                    </a>
+                    <a class="footer-social" href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-tiktok" viewBox="0 0 16 16">
+                            <path
+                                d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>Menu</h5>
+                <ul>
+                    <li><a href="#">Makanan</a></li>
+                    <li><a href="#">Minuman</a></li>
+                    <li><a href="#">Dessert</a></li>
+                    <li><a href="#">Menu Spesial</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Info</h5>
+                <ul>
+                    <li><a href="#">Tentang Kami</a></li>
+                    <li><a href="#">Karir</a></li>
+                    <li><a href="#">Event</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h5>Kontak</h5>
+                <ul>
+                    <li><a href="#">halo@kanta.id</a></li>
+                    <li><a href="#">+62 21 7890 1234</a></li>
+                    <li><a href="#">Kemang, Jaksel</a></li>
+                    <li><a href="#">Buka setiap hari</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Kanta. All rights reserved.</p>
+            <p><a href="#">Kebijakan Privasi</a> · <a href="#">Syarat & Ketentuan</a></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
